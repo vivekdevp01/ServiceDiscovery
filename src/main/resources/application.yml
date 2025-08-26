@@ -1,0 +1,16 @@
+#spring.application.name=UberServiceDiscovery
+spring:
+  application:
+    name: UberServiceDiscovery
+
+server:
+  port: 8761
+
+eureka:
+  instance:
+    hostname: my-registry
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+#    service-url:
+#        defaultZone: http://my-registry:8761/eureka/
